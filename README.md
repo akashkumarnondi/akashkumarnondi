@@ -43,13 +43,13 @@ Method: MFCC audio features + TimeDistributed LSTM network.
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Tech |
-|---------|--------------|------|
-| 🎤 [**Real-Time Speech Emotion Recognition**](https://github.com) | Multi-threaded desktop app that captures live microphone audio, extracts MFCC, Chroma and Mel features, and classifies emotions in real time. | `Python` `Scikit-learn` `Librosa` `PyAudio` `Tkinter` |
-| 🍅 [**Tomato Leaf Disease Classification**](https://github.com) | Computer vision pipeline that classifies 8 disease categories using transfer learning with VGG16. | `Python` `TensorFlow` `Keras` `VGG16` |
-| 📰 [**Fake News Detection (NLP)**](https://github.com) | Text classification pipeline (stemming, stopword removal, TF-IDF, Logistic Regression) trained on 20,800+ articles. | `Python` `NLTK` `Scikit-learn` `Pandas` |
-| 💓 [**IoT Health Monitoring System**](https://github.com) | ESP8266 + MAX30100 pulse oximeter with a live AJAX web dashboard for heart rate (BPM) and SpO2. | `C++` `ESP8266` `Arduino` `AJAX` |
-| 📚 [**Book Review & Reading List App**](https://github.com) | Responsive web app to explore books, read ratings and reviews, and manage a reading wishlist. | `React` `Vite` `Tailwind CSS` `JavaScript` |
+| Project | Tech |
+|---------|------|
+| 🎤 *[Real-Time Speech Emotion Recognition](https://github.com)*<br/>Live microphone audio → emotion classification | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Tkinter](https://img.shields.io/badge/-Tkinter-555?style=flat-square) |
+| 🍅 *[Tomato Leaf Disease Classification](https://github.com)*<br/>VGG16 transfer learning, 8 disease classes | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white) |
+| 📰 *[Fake News Detection](https://github.com)*<br/>NLP + Logistic Regression on 20,800+ articles | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NLTK](https://img.shields.io/badge/-NLTK-555?style=flat-square) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
+| 💓 *[IoT Health Monitoring](https://github.com)*<br/>Live heart rate and SpO2 dashboard | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![ESP8266](https://img.shields.io/badge/-ESP8266-555?style=flat-square) |
+| 📚 *[Book Review & Reading List](https://github.com)*<br/>Explore books, reviews and wishlists | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
 
 ---
 
