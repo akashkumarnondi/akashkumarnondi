@@ -108,12 +108,12 @@ Method: MFCC audio features + TimeDistributed LSTM network.
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akashkumarnondi2001&show_icons=true&hide_border=true&count_private=true" height="150" alt="GitHub stats"/>
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=akashkumarnondi2001&show_icons=true&hide_border=true&count_private=true" height="150" alt="GitHub stats"/>
   <img src="https://streak-stats.demolab.com/?user=akashkumarnondi2001&hide_border=true" height="150" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashkumarnondi2001&layout=compact&langs_count=8&hide_border=true" alt="Most used languages"/>
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=akashkumarnondi2001&layout=compact&langs_count=8&hide_border=true" alt="Most used languages"/>
 </p>
 
 ---
