@@ -106,9 +106,8 @@ Method: MFCC audio features + TimeDistributed LSTM network.
 ---
 
 ## 📊 GitHub Activity
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=akashkumarnondi2001&hide_border=false" height="150" alt="GitHub streak"/>
+  <img src="https://demolab.com" height="150" alt="GitHub streak"/>
 </p>
 
 ---
