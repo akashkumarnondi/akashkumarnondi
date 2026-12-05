@@ -28,16 +28,10 @@ I build things that work end to end: mobile apps, machine learning pipelines, fu
 
 ## 📄 Published Research
 
-**Speech Emotion Recognition from Audio Data Using LSTM Model**
-*International Journal of Advanced Computer Science and Applications (IJACSA), Vol. 16, No. 7, 2025*
+*Speech Emotion Recognition from Audio Data Using LSTM Model*<br/>
+IJACSA, Vol. 16, No. 7, 2025 · MFCC + TimeDistributed LSTM
 
-| Dataset | Accuracy |
-|---------|----------|
-| TESS    | **98.05%** |
-| RAVDESS | **91.25%** |
-
-Method: MFCC audio features + TimeDistributed LSTM network.
-🔗 [Read Publication](https://thesai.org) · [Source Code](https://github.com) · DOI: `10.14569/IJACSA.2025.0160726`
+[![DOI](https://img.shields.io/badge/DOI-10.14569%2FIJACSA.2025.0160726-blue?style=flat-square)](https://doi.org/10.14569/IJACSA.2025.0160726) [![Code](https://img.shields.io/badge/Source-Code-181717?style=flat-square&logo=github)](https://github.com)
 
 ---
 
