@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-I build things that work end to end: mobile apps, machine learning pipelines, full-stack web apps and embedded IoT systems. I am a first-semester Master's student at **Technische Universität Darmstadt** and a **published researcher** in speech emotion recognition.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=500&pause=10000&width=435&lines=I+build+software+that+works+end+to+end+published+mobile+apps%2C+machine+learning+pipelines%2C+full-stack+web+apps%2C+and+embedded+IoT+systems.+I+am+a+Master's+student+in+Computer+Science+at+**Technische+Universit%C3%A4t+Darmstadt**+and+a+**published+researcher**+in+speech+emotion+recognition.)](https://git.io/typing-svg)
 
 🎯 **Looking for:** Working Student (Werkstudent) or Internship roles in **Software Development, AI/ML, or Mobile/Web Development** in Germany.
 
