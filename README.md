@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="mailto:akash.nondi2001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://linkedin.com/in/akash-nondi-360738450"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/akash-nondi-360738450"><img src="https://img.shields.io/badge/LinkedIn-F7931E?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 ---
