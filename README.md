@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Werkstudent%20%2F%20Internship-brightgreen?style=for-the-badge" alt="Open to work"/>
-  <img src="https://img.shields.io/badge/Location-Darmstadt%2C%20Germany-blue?style=for-the-badge" alt="Location"/>
+  <img src="https://img.shields.io/badge/Open%20to%20%C2%B7%20Werkstudent%20%2F%20Internship-2EA043?style=for-the-badge" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/Location%20%C2%B7%20Heidelberg%2C%20Germany-0969DA?style=for-the-badge" alt="Location"/>
 </p>
 
 <p align="center">
